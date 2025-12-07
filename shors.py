@@ -9,7 +9,7 @@ def write(text):
     steps.write(f"{time_now} {text}\n")
 
 # Main :D
-with open("public.txt", 'r') as public:
+with open("public_keys.txt", 'r') as public:
     for N in public:
         N = int(N.strip())
         
